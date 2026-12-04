@@ -49,3 +49,7 @@
 [submodule "ResiWF-Pack"]
 	path = ResiWF-Pack
 	url = https://github.com/Althandir/Anno-117-ResidenceWorkforce-Specialists-Pack.git
+[submodule "Mythics-Pack"]
+	path = Mythics-Pack
+	url = https://github.com/Althandir/Anno-117-Mythic-Specialists.git
+	branch = Release
