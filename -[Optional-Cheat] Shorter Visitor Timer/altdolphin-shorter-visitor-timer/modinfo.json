@@ -1,0 +1,33 @@
+{
+  "ModID": "althandir-altdolphin-shorter-visitor-timer",
+  "Version": "3.0.0",
+  "Anno": 8,
+  "Difficulty": "cheat",
+  "ModName": {
+    "English": "[Cheat] Shorter Visitor Timer"
+  },
+  "Category": {
+    "English": "Mod"
+  },
+  "Description": {
+    "English": "Reduces the timer of all visitors independently of City Level to default 30min. Also allows controlling the Chance of Mythics per Splendor Level."
+  },
+  "CreatorName": "Altdolphin",
+
+  "Options": {
+    "VisitorTime":
+    {
+      "label": "Timer in Minutes",
+      "type": "slider",
+      "values": [1, 120, 1],
+      "default": "30"
+    },
+    "Mythic_Chance_Per_SplendorLevel":
+    {
+      "label": "Chance of Mythics per Splendor Level (Base 2%)",
+      "type": "slider",
+      "values": [2, 5, 1],
+      "default": "2"
+    }    
+  }
+}

@@ -1,0 +1,187 @@
+<ModOps>
+  <ModOp Merge="@173079">
+    <VisitorsConfig>
+      <DeliveryTimeByCityLevel>
+        <Item>
+          <CityStatusLevel>1</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>2</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>3</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>4</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>5</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>6</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>7</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>8</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>9</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>10</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>11</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>12</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>13</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>14</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>15</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>16</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>17</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>18</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>19</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>20</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>21</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>22</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>23</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>24</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>25</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>26</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>27</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>28</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>29</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>30</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>31</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>32</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>33</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>34</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>35</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+        <Item>
+          <CityStatusLevel>36</CityStatusLevel>
+          <Time><ModValue Insert="$VisitorTime * 60 * 1000" /></Time>
+        </Item>
+      </DeliveryTimeByCityLevel>
+      <VisitorPools>
+        <Item>
+          <Rarity>Rare</Rarity>
+          <Pool>173298</Pool>
+          <EnableSigmoidWeight>1</EnableSigmoidWeight>
+          <SigmoidInitialLimit>90</SigmoidInitialLimit>
+          <SigmoidFinalLimit>10</SigmoidFinalLimit>
+          <SigmoidPrestigeTurningPoint>12500</SigmoidPrestigeTurningPoint>
+          <SigmoidSteepness>0.0001</SigmoidSteepness>
+        </Item>
+        <Item>
+          <Rarity>Epic</Rarity>
+          <Pool>173299</Pool>
+          <EnableSigmoidWeight>1</EnableSigmoidWeight>
+          <SigmoidInitialLimit>20</SigmoidInitialLimit>
+          <SigmoidFinalLimit>80</SigmoidFinalLimit>
+          <SigmoidPrestigeTurningPoint>15500</SigmoidPrestigeTurningPoint>
+          <SigmoidSteepness>0.00015</SigmoidSteepness>
+        </Item>
+        <Item>
+          <Rarity>Legendary</Rarity>
+          <Pool>173300</Pool>
+          <EnableSigmoidWeight>1</EnableSigmoidWeight>
+          <SigmoidFinalLimit>120</SigmoidFinalLimit>
+          <SigmoidPrestigeTurningPoint>80000</SigmoidPrestigeTurningPoint>
+          <SigmoidSteepness>0.00004</SigmoidSteepness>
+        </Item>
+        <Item>
+          <Rarity>Mythic</Rarity>
+          <Pool>173301</Pool>
+          <BaseChanceFromSplendorStages><ModValue Insert="$Mythic_Chance_Per_SplendorLevel" /></BaseChanceFromSplendorStages>
+        </Item>
+      </VisitorPools>
+    </VisitorsConfig>
+
+
+  </ModOp>
+</ModOps>

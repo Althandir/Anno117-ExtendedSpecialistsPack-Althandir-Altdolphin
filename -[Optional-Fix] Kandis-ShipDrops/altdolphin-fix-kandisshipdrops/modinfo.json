@@ -1,0 +1,16 @@
+{
+  "ModID": "altdolphin-fix-kandisshipdrops",
+  "Version": "3.0.0",
+  "Anno": 8,
+  "Difficulty": "unchanged",
+  "ModName": {
+    "English": "[Fix] Missing KandisShipDrops"
+  },
+  "Description": {
+    "English": "Optional Fix for missing Drops from Kandis Ships (gameversion 3.0.2) | Remove if no longer required"
+  },
+  "Category": {
+    "English": "Mod"
+  },
+  "CreatorName": "Altdolphin"
+}

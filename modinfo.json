@@ -22,7 +22,8 @@
       "althandir-altdolphin-specialists-publicservice-areaeffects-pack",
       "althandir-altdolphin-specialists-residenceworkforce-pack",
       "althandir-altdolphin-specialists-shrine-pack",
-      "althandir-altdolphin-specialists-warehouse-pack"],
+      "althandir-altdolphin-specialists-warehouse-pack",
+      "althandir-altdolphin-specialists-mythics"],
     "Deprecate": [
       "althandir-altdolphin-specialists-consumptionreward-pack",
       "althandir-altdolphin-specialists-warehousecapacity-pack"
@@ -76,6 +77,5 @@
   },
 
   "CreatorName": "Althandir / Altdolphin",
-  "CreatorContact": "althandir via Anno-Modding-Discord",
-  "Image": "ModListingImg.png"
+  "CreatorContact": "althandir via Anno-Modding-Discord"
 }
