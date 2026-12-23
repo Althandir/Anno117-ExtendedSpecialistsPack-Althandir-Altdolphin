@@ -19,8 +19,8 @@
     {
       "label": "Timer in Minutes",
       "type": "slider",
-      "values": [1, 120, 1],
-      "default": "30"
+      "values": [1, 180, 1],
+      "default": "45"
     },
     "Mythic_Chance_Per_SplendorLevel":
     {
