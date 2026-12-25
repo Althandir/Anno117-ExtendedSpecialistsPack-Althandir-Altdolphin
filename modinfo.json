@@ -1,6 +1,6 @@
 {
-  "ModID": "althandir-altdolphin-specialists-pack",
-  "Version": "3.0.3",
+  "ModID": "althandir-altdolphin-item-pack",
+  "Version": "3.0.4",
   "Anno": 8,
   "LoadAfterIds": [  
     
@@ -37,17 +37,17 @@
   },
 
   "ModName": {
-    "English": "Specialist Pack by Althandir / Altdolphin",
-    "German": "Spezialisten Pack von Althandir / Altdolphin",
-    "French": "[EN] Specialist Pack by Althandir / Altdolphin",
-    "Italian": "[EN] Specialist Pack by Althandir / Altdolphin",
-    "Polish": "[EN] Specialist Pack by Althandir / Altdolphin",
-    "Spanish": "[EN] Specialist Pack by Althandir / Altdolphin",
-    "Chinese": "[EN] Specialist Pack by Althandir / Altdolphin",
-    "Japanese": "[EN] Specialist Pack by Althandir / Altdolphin",
-    "Korean": "[EN] Specialist Pack by Althandir / Altdolphin",
-    "Taiwanese": "[EN] Specialist Pack by Althandir / Altdolphin",
-    "Russian": "[EN] Specialist Pack by Althandir / Altdolphin"
+    "English": "Items-Pack by Althandir / Altdolphin",
+    "German": "Items-Pack von Althandir / Altdolphin",
+    "French": "[EN] Items-Pack by Althandir / Altdolphin",
+    "Italian": "[EN] Items-Pack by Althandir / Altdolphin",
+    "Polish": "[EN] Items-Pack by Althandir / Altdolphin",
+    "Spanish": "[EN] Items-Pack by Althandir / Altdolphin",
+    "Chinese": "[EN] Items-Pack by Althandir / Altdolphin",
+    "Japanese": "[EN] Items-Pack by Althandir / Altdolphin",
+    "Korean": "[EN] Items-Pack by Althandir / Altdolphin",
+    "Taiwanese": "[EN] Items-Pack by Althandir / Altdolphin",
+    "Russian": "[EN] Items-Pack by Althandir / Altdolphin"
   },
   "Description": {
     "English": "Adds new Specialists to Anno 117. \nINFO: If you update this mod from a more older version please first DELETE this mod completely and redownload it!",
